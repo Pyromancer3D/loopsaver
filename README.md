@@ -25,7 +25,7 @@ Download it from the [Releases page](https://github.com/Pyromancer3D/loopsaver/r
 | Locks before sleep | If the PC goes to sleep during playback, it is locked first. |
 | Stays awake | The display doesn't dim or turn off while playing. |
 | Picture size | Fit (black bars), Fill (crops the edges) or Stretch. Rotated phone videos show upright. |
-| Settings window | Choose the file, picture size and clock sync, then press Start. |
+| Settings window | Choose the file, picture size and clock sync, then press Start. Shows the version number at the bottom. |
 
 ## Keys while playing
 
@@ -39,7 +39,7 @@ Download it from the [Releases page](https://github.com/Pyromancer3D/loopsaver/r
 ### Linux
 
     tar xzf loopsaver-linux-x86_64.tar.gz
-    cd loopsaver-0.3.0
+    cd loopsaver-0.3.1
     ./install.sh
 
 Everything goes in your home folder and root isn't needed, so this also works on

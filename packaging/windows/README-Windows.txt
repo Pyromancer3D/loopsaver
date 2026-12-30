@@ -1,4 +1,4 @@
-Loopsaver 0.3.0 for Windows 10 and 11: portable copy
+Loopsaver 0.3.1 for Windows 10 and 11: portable copy
 ====================================================
 
 ESC LOCKS THE PC. Make sure you know your Windows password or PIN first.

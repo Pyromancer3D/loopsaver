@@ -122,6 +122,11 @@ impl eframe::App for App {
             }
         }
 
+        egui::TopBottomPanel::bottom("version").show_separator_line(false)
+            .frame(egui::Frame::central_panel(&ctx.style()).inner_margin(egui::Margin { left: 20, right: 20, top: 4, bottom: 10 }))
+            .show(ctx, |ui| {
+                ui.label(RichText::new(concat!("Version ", env!("CARGO_PKG_VERSION"))).color(Color32::from_gray(175)));
+            });
         egui::CentralPanel::default().frame(egui::Frame::central_panel(&ctx.style()).inner_margin(20.0)).show(ctx, |ui| {
             ui.heading("Video or GIF to loop");
             ui.horizontal(|ui| {

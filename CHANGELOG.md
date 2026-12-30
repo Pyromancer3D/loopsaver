@@ -2,6 +2,11 @@
 
 Newest first. Versions before 0.3.0 were test builds and weren't published here.
 
+## 0.3.1 (2026-12-29)
+
+### Added
+- The settings window shows the version number at the bottom.
+
 ## 0.3.0 (2026-12-29)
 
 First release for both Linux and Windows, and the first one published on GitHub. It

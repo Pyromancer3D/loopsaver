@@ -15,7 +15,7 @@ BrandingText "Loopsaver ${VERSION}"
 !define MUI_ICON "loopsaver.ico"
 !define MUI_UNICON "loopsaver.ico"
 
-VIProductVersion "0.3.0.10"
+VIProductVersion "0.3.1.0"
 VIAddVersionKey "ProductName" "Loopsaver"
 VIAddVersionKey "FileDescription" "Loopsaver installer"
 VIAddVersionKey "FileVersion" "${VERSION}"
